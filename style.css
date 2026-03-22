@@ -1,0 +1,290 @@
+body {
+    margin: 0;
+}
+
+header {
+    background-color: rgb(17, 16, 16);
+}
+
+#tituloPrincipal {
+    color:antiquewhite;
+    text-align: center;
+    padding: 16px;
+    margin: 0;
+}
+
+body {
+    background-image: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://images.steamusercontent.com/ugc/771725369254222433/986CBE4F61D13A38A33BCE485FB7CF4D85871FDA/?imw=1024&imh=576&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true");
+    background-size: cover;      
+    background-position: center; 
+    /*background-repeat: no-repeat;/*/
+    background-attachment: fixed; /* 🔥 ISSO RESOLVE */
+}
+
+.card {
+  background-color: #d3d3d3; /* cinza claro */
+  width: 60%;
+  margin: 40px auto; /* centraliza horizontal */
+  padding: 30px;
+  border-radius: 20px; /* cantos arredondados */
+  text-align: center;
+}
+
+#sugestoes {
+  margin-top: 4px;
+  position: absolute;   /* 🔥 faz flutuar */
+  top: 60px;            /* abaixo do input */
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 600px;
+  background: white;
+
+  border-radius: 10px;
+
+  max-height: 300px;
+  overflow-y: auto;
+
+  z-index: 10; /* fica por cima */
+}
+
+.sugestao {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 16px;
+  cursor: pointer;
+}
+
+.sugestao:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+.foto-sugestao {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.container {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.bg {
+  width: 400px;
+  display: block;
+}
+
+.input-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 250px;
+  padding: 10px;
+
+  font-size: 18px;
+  text-align: center;
+
+  border: none;
+  border-radius: 10px;
+
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.8);
+  color: #000;
+}
+#inputPersonagem {
+  background-color: rgba(255, 255, 255, 0.2); /* transparente bonito */
+  color: black;
+}
+
+#inputPersonagem::placeholder {
+  color: black;
+}
+
+#tabela {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: separate; /* 🔥 IMPORTANTE */
+  border-spacing: 8px;       /* 🔥 espaço entre células */
+  color: white;
+}
+
+#tabela td, #tabela th {
+  background-color: #1e3a5f; /* azul base */
+
+  border: 3px solid #0a1a2f; /* 🔥 borda grossa */
+  border-radius: 8px;
+
+  padding: 15px;
+  text-align: center;
+  width: 50px;
+  height: 50px;
+}
+
+#tabela td {
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+#tabela th {
+  background-color: rgba(255,255,255,0.2);
+}
+
+#tabela td.certo {
+  background-color: #2ecc71;
+}
+
+#tabela td.errado {
+  background-color: #e74c3c;
+}
+
+tr {
+  animation: aparecer 0.3s ease;
+}
+
+#tabela td {
+  transition: 0.2s;
+}
+
+#tabela tr:hover td {
+  transform: scale(1.02);
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#restart {
+  display: block;
+  margin: 20px auto;
+
+  padding: 12px 25px;
+  font-size: 18px;
+
+  background-color: #4CAF50;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+#streak {
+  position: absolute;
+
+  top: 30%;
+  right: -300px; /* 👉 ajusta isso */
+
+  transform: translateY(-50%);
+
+  color: white;
+  font-size: 28px;
+
+  background: rgba(0,0,0,0.7);
+  padding: 8px 12px;
+  border-radius: 10px;
+
+  white-space: nowrap;
+}
+
+#tentativas {
+  position: absolute;
+
+  left: -300px; /* 🔥 lado oposto */
+  top: 30%;
+  transform: translateY(-50%);
+
+  color: white;
+  font-size: 28px;
+
+  background: rgba(0,0,0,0.7);
+  padding: 8px 12px;
+  border-radius: 10px;
+
+  white-space: nowrap;
+}
+
+.info-reveal {
+  margin: 15px 0;
+  text-align: left;
+}
+
+.info-reveal p {
+  margin: 5px 0;
+}
+
+#overlay-derrota {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.8);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+}
+
+.caixa-derrota {
+  background: #111;
+  padding: 30px;
+
+  border-radius: 15px;
+  text-align: center;
+
+  color: white;
+}
+
+.foto-reveal {
+  width: 120px;
+  margin: 15px 0;
+}
+
+.caixa-derrota {
+  animation: aparecer 0.3s ease;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.sugestao {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.sugestao:hover {
+  background-color: #333;
+}
+
+.selecionado {
+  background-color: #444;
+  outline: 2px solid #ff6600;
+  border-radius: 5px;
+}
