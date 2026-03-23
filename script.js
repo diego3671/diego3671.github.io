@@ -520,7 +520,7 @@ function atualizarTentativasUI() {
 
   const usadas = 5 - tentativasRestantes;
 
-  el.textContent = `Tentativas: ${usadas}/5 🎯`;
+  el.textContent = `Tries: ${usadas}/5 🎯`;
 
   /*if (usadas >= 4) {
   el.style.background = "rgba(255,0,0,0.7)";
@@ -651,7 +651,7 @@ input.addEventListener("input", function() {
     sugestoesAtuais = personagens
         .filter(p => p.nome.toLowerCase().includes(valor))
         .sort((a, b) => a.nome.localeCompare(b.nome));
-
+  sugestoesDiv.style.display = "block";
   sugestoesAtuais.forEach(p => {
     const div = document.createElement("div");
     div.classList.add("sugestao");
