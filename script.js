@@ -159,7 +159,7 @@ const personagensDR2 = [
     nome: "Chiaki Nanami",
     genero: "Female",
     jogo: "DR2",
-    cabelo: "Pink",
+    cabelo: "Silver",
     status: "Dead",
     altura: "160cm",
     foto: "assets/chiaki.png"
@@ -351,7 +351,7 @@ const personagensUDG = [
     nome: "Haiji Towa",
     genero: "Male",
     jogo: "UDG",
-    cabelo: "Brown",
+    cabelo: "Black",
     status: "Alive",
     altura: "180cm",
     foto: "assets/haiji.png"
@@ -435,7 +435,7 @@ const personagensV3 = [
     nome: "Tenko Chabashira",
     genero: "Female",
     jogo: "DRV3",
-    cabelo: "Blue",
+    cabelo: "Black",
     status: "Dead",
     altura: "160cm",
     foto: "assets/tenko.png"
@@ -498,10 +498,10 @@ const personagensV3 = [
     nome: "K1-B0",
     genero: "Male",
     jogo: "DRV3",
-    cabelo: "Brown",
-    status: "Alive",
+    cabelo: "White",
+    status: "Dead",
     altura: "160cm",
-    foto: "assets/kibo.png"
+    foto: "assets/keebo.png"
   }
 ];
 
